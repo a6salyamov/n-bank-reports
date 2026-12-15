@@ -1,0 +1,727 @@
+{
+  "uid": "7e82f623c09ededd",
+  "name": "userCanChangeName(String) [2] name=f Fsi",
+  "fullName": "api.iteration2.UpdateProfileNameTest.userCanChangeName",
+  "historyId": "ebd70986619f481feb7c7279e538d88b",
+  "time": {
+    "start": 1797326808759,
+    "stop": 1797326811688,
+    "duration": 2929
+  },
+  "description": "",
+  "status": "passed",
+  "flaky": false,
+  "newFailed": false,
+  "newBroken": false,
+  "newPassed": false,
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "beforeStages": [],
+  "testStage": {
+    "description": "",
+    "status": "passed",
+    "steps": [
+      {
+        "name": "Создать пользователя 6opkEn9R9kza",
+        "time": {
+          "start": 1797326808763,
+          "stop": 1797326809704,
+          "duration": 941
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Отправить запрос POST /api/v1/admin/users",
+            "time": {
+              "start": 1797326808767,
+              "stop": 1797326809688,
+              "duration": 921
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Проверить ответ по спецификации",
+                "time": {
+                  "start": 1797326809686,
+                  "stop": 1797326809688,
+                  "duration": 2
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 1,
+            "attachmentsCount": 2,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Отправить запрос POST /api/v1/auth/login",
+        "time": {
+          "start": 1797326809712,
+          "stop": 1797326810136,
+          "duration": 424
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Проверить ответ по спецификации",
+            "time": {
+              "start": 1797326810136,
+              "stop": 1797326810136,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 1,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Обновить профиль клиента",
+        "time": {
+          "start": 1797326810137,
+          "stop": 1797326810451,
+          "duration": 314
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Отправить запрос PUT /api/v1/customer/profile",
+            "time": {
+              "start": 1797326810139,
+              "stop": 1797326810440,
+              "duration": 301
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Проверить ответ по спецификации",
+                "time": {
+                  "start": 1797326810439,
+                  "stop": 1797326810440,
+                  "duration": 1
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 1,
+            "attachmentsCount": 2,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Проверить сообщение об успехе, новое имя и логин в ответе",
+        "time": {
+          "start": 1797326810451,
+          "stop": 1797326810452,
+          "duration": 1
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Проверить сообщение об успехе",
+            "time": {
+              "start": 1797326810452,
+              "stop": 1797326810452,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Ожидаемое значение: Profile updated successfully",
+                "time": {
+                  "start": 1797326810452,
+                  "stop": 1797326810452,
+                  "duration": 0
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              },
+              {
+                "name": "Фактическое значение: Profile updated successfully",
+                "time": {
+                  "start": 1797326810452,
+                  "stop": 1797326810452,
+                  "duration": 0
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 2,
+            "attachmentsCount": 0,
+            "hasContent": true,
+            "attachmentStep": false
+          },
+          {
+            "name": "Проверить имя в профиле",
+            "time": {
+              "start": 1797326810452,
+              "stop": 1797326810452,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Ожидаемое значение: f Fsi",
+                "time": {
+                  "start": 1797326810452,
+                  "stop": 1797326810452,
+                  "duration": 0
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              },
+              {
+                "name": "Фактическое значение: f Fsi",
+                "time": {
+                  "start": 1797326810452,
+                  "stop": 1797326810452,
+                  "duration": 0
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 2,
+            "attachmentsCount": 0,
+            "hasContent": true,
+            "attachmentStep": false
+          },
+          {
+            "name": "Проверить логин в профиле",
+            "time": {
+              "start": 1797326810452,
+              "stop": 1797326810452,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Ожидаемое значение: 6opkEn9R9kza",
+                "time": {
+                  "start": 1797326810452,
+                  "stop": 1797326810452,
+                  "duration": 0
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              },
+              {
+                "name": "Фактическое значение: 6opkEn9R9kza",
+                "time": {
+                  "start": 1797326810452,
+                  "stop": 1797326810452,
+                  "duration": 0
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 2,
+            "attachmentsCount": 0,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 9,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Получить профиль клиента",
+        "time": {
+          "start": 1797326810452,
+          "stop": 1797326810920,
+          "duration": 468
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Отправить запрос GET /api/v1/customer/profile",
+            "time": {
+              "start": 1797326810459,
+              "stop": 1797326810900,
+              "duration": 441
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Проверить ответ по спецификации",
+                "time": {
+                  "start": 1797326810899,
+                  "stop": 1797326810900,
+                  "duration": 1
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 1,
+            "attachmentsCount": 2,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Проверить имя и логин при повторном запросе профиля",
+        "time": {
+          "start": 1797326810921,
+          "stop": 1797326810921,
+          "duration": 0
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Проверить имя в профиле",
+            "time": {
+              "start": 1797326810921,
+              "stop": 1797326810921,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Ожидаемое значение: f Fsi",
+                "time": {
+                  "start": 1797326810921,
+                  "stop": 1797326810921,
+                  "duration": 0
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              },
+              {
+                "name": "Фактическое значение: f Fsi",
+                "time": {
+                  "start": 1797326810921,
+                  "stop": 1797326810921,
+                  "duration": 0
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 2,
+            "attachmentsCount": 0,
+            "hasContent": true,
+            "attachmentStep": false
+          },
+          {
+            "name": "Проверить логин в профиле",
+            "time": {
+              "start": 1797326810921,
+              "stop": 1797326810921,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Ожидаемое значение: 6opkEn9R9kza",
+                "time": {
+                  "start": 1797326810921,
+                  "stop": 1797326810921,
+                  "duration": 0
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              },
+              {
+                "name": "Фактическое значение: 6opkEn9R9kza",
+                "time": {
+                  "start": 1797326810921,
+                  "stop": 1797326810921,
+                  "duration": 0
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 2,
+            "attachmentsCount": 0,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 6,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Найти пользователя 6opkEn9R9kza в БД",
+        "time": {
+          "start": 1797326810926,
+          "stop": 1797326810986,
+          "duration": 60
+        },
+        "status": "passed",
+        "steps": [],
+        "attachments": [],
+        "parameters": [
+          {
+            "name": "username",
+            "value": "6opkEn9R9kza"
+          }
+        ],
+        "shouldDisplayMessage": false,
+        "stepsCount": 0,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Проверить, что новое имя сохранено в БД",
+        "time": {
+          "start": 1797326810986,
+          "stop": 1797326810986,
+          "duration": 0
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Ожидаемое значение: f Fsi",
+            "time": {
+              "start": 1797326810986,
+              "stop": 1797326810986,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          },
+          {
+            "name": "Фактическое значение: f Fsi",
+            "time": {
+              "start": 1797326810986,
+              "stop": 1797326810986,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Удалить тестового пользователя с ID 31",
+        "time": {
+          "start": 1797326810987,
+          "stop": 1797326811687,
+          "duration": 700
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Отправить запрос DELETE /api/v1/admin/users/{id} (id=31)",
+            "time": {
+              "start": 1797326811006,
+              "stop": 1797326811687,
+              "duration": 681
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Проверить ответ по спецификации",
+                "time": {
+                  "start": 1797326811684,
+                  "stop": 1797326811687,
+                  "duration": 3
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 1,
+            "attachmentsCount": 2,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      }
+    ],
+    "attachments": [],
+    "parameters": [],
+    "shouldDisplayMessage": false,
+    "stepsCount": 35,
+    "attachmentsCount": 10,
+    "hasContent": true,
+    "attachmentStep": false
+  },
+  "afterStages": [],
+  "labels": [
+    {
+      "name": "junit.platform.uniqueid",
+      "value": "[engine:junit-jupiter]/[class:api.iteration2.UpdateProfileNameTest]/[test-template:userCanChangeName(java.lang.String)]/[test-template-invocation:#2]"
+    },
+    {
+      "name": "host",
+      "value": "runnervmdxvd2"
+    },
+    {
+      "name": "thread",
+      "value": "3639@runnervmdxvd2.ForkJoinPool-1-worker-1(23)"
+    },
+    {
+      "name": "framework",
+      "value": "junit-platform"
+    },
+    {
+      "name": "language",
+      "value": "java"
+    },
+    {
+      "name": "package",
+      "value": "api.iteration2.UpdateProfileNameTest"
+    },
+    {
+      "name": "testClass",
+      "value": "api.iteration2.UpdateProfileNameTest"
+    },
+    {
+      "name": "testMethod",
+      "value": "userCanChangeName"
+    },
+    {
+      "name": "suite",
+      "value": "api.iteration2.UpdateProfileNameTest"
+    },
+    {
+      "name": "resultFormat",
+      "value": "allure2"
+    }
+  ],
+  "parameters": [],
+  "links": [],
+  "hidden": false,
+  "retry": false,
+  "extra": {
+    "severity": "normal",
+    "retries": [],
+    "categories": [],
+    "history": {
+      "statistic": {
+        "failed": 0,
+        "broken": 0,
+        "skipped": 0,
+        "passed": 2,
+        "unknown": 0,
+        "total": 2
+      },
+      "items": [
+        {
+          "uid": "1b43aa801003a4c0",
+          "reportUrl": "../../20/allure-report//#testresult/1b43aa801003a4c0",
+          "status": "passed",
+          "time": {
+            "start": 1797326554973,
+            "stop": 1797326559085,
+            "duration": 4112
+          }
+        }
+      ]
+    },
+    "tags": []
+  },
+  "source": "7e82f623c09ededd.json",
+  "parameterValues": []
+}

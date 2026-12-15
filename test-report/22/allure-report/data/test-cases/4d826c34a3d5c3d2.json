@@ -1,0 +1,99 @@
+{
+  "uid": "4d826c34a3d5c3d2",
+  "name": "userCannotTransferWhenFraudCheckBlocked(FraudCheckStub)",
+  "fullName": "api.iteration2.TransferWithFraudCheckTest.userCannotTransferWhenFraudCheckBlocked",
+  "historyId": "28ce532564d8697d65dff71e12f2f19d",
+  "time": {
+    "start": 1797326805775,
+    "stop": 1797326805775,
+    "duration": 0
+  },
+  "description": "",
+  "status": "skipped",
+  "statusMessage": "Test requires backend version: with_fraud_check_with_transfer_fix, current version: with_database_with_fix",
+  "flaky": false,
+  "newFailed": false,
+  "newBroken": false,
+  "newPassed": false,
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "beforeStages": [],
+  "afterStages": [],
+  "labels": [
+    {
+      "name": "junit.platform.uniqueid",
+      "value": "[engine:junit-jupiter]/[class:api.iteration2.TransferWithFraudCheckTest]/[method:userCannotTransferWhenFraudCheckBlocked(common.wiremock.FraudCheckStub)]"
+    },
+    {
+      "name": "host",
+      "value": "runnervmdxvd2"
+    },
+    {
+      "name": "thread",
+      "value": "3639@runnervmdxvd2.ForkJoinPool-1-worker-2(24)"
+    },
+    {
+      "name": "framework",
+      "value": "junit-platform"
+    },
+    {
+      "name": "language",
+      "value": "java"
+    },
+    {
+      "name": "package",
+      "value": "api.iteration2.TransferWithFraudCheckTest"
+    },
+    {
+      "name": "testClass",
+      "value": "api.iteration2.TransferWithFraudCheckTest"
+    },
+    {
+      "name": "testMethod",
+      "value": "userCannotTransferWhenFraudCheckBlocked"
+    },
+    {
+      "name": "suite",
+      "value": "api.iteration2.TransferWithFraudCheckTest"
+    },
+    {
+      "name": "resultFormat",
+      "value": "allure2"
+    }
+  ],
+  "parameters": [],
+  "links": [],
+  "hidden": false,
+  "retry": false,
+  "extra": {
+    "severity": "normal",
+    "retries": [],
+    "categories": [],
+    "history": {
+      "statistic": {
+        "failed": 0,
+        "broken": 0,
+        "skipped": 2,
+        "passed": 0,
+        "unknown": 0,
+        "total": 2
+      },
+      "items": [
+        {
+          "uid": "7c5450a1dc64ba97",
+          "reportUrl": "../../20/allure-report//#testresult/7c5450a1dc64ba97",
+          "status": "skipped",
+          "statusDetails": "Test requires backend version: with_fraud_check_with_transfer_fix, current version: with_database_with_fix",
+          "time": {
+            "start": 1797326552189,
+            "stop": 1797326552189,
+            "duration": 0
+          }
+        }
+      ]
+    },
+    "tags": []
+  },
+  "source": "4d826c34a3d5c3d2.json",
+  "parameterValues": []
+}

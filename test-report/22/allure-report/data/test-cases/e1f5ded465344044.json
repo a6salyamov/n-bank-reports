@@ -1,0 +1,103 @@
+{
+  "uid": "e1f5ded465344044",
+  "name": "userCannotCreateDepositWithInvalidAmount(double, String)",
+  "fullName": "api.iteration2.CreateDepositTest.userCannotCreateDepositWithInvalidAmount",
+  "historyId": "909cd5ea3bb3349472044501b5a14f6a",
+  "time": {
+    "start": 1797326817902,
+    "stop": 1797326817902,
+    "duration": 0
+  },
+  "description": "",
+  "status": "skipped",
+  "statusMessage": "Test requires backend version: with_validation_fix, current version: with_database_with_fix",
+  "flaky": false,
+  "newFailed": false,
+  "newBroken": false,
+  "newPassed": false,
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "beforeStages": [],
+  "afterStages": [],
+  "labels": [
+    {
+      "name": "junit.platform.uniqueid",
+      "value": "[engine:junit-jupiter]/[class:api.iteration2.CreateDepositTest]/[test-template:userCannotCreateDepositWithInvalidAmount(double, java.lang.String)]"
+    },
+    {
+      "name": "host",
+      "value": "runnervmdxvd2"
+    },
+    {
+      "name": "thread",
+      "value": "3639@runnervmdxvd2.ForkJoinPool-1-worker-1(23)"
+    },
+    {
+      "name": "framework",
+      "value": "junit-platform"
+    },
+    {
+      "name": "language",
+      "value": "java"
+    },
+    {
+      "name": "package",
+      "value": "api.iteration2.CreateDepositTest"
+    },
+    {
+      "name": "testClass",
+      "value": "api.iteration2.CreateDepositTest"
+    },
+    {
+      "name": "testMethod",
+      "value": "userCannotCreateDepositWithInvalidAmount"
+    },
+    {
+      "name": "suite",
+      "value": "api.iteration2.CreateDepositTest"
+    },
+    {
+      "name": "AS_ID",
+      "value": "-1"
+    },
+    {
+      "name": "resultFormat",
+      "value": "allure2"
+    }
+  ],
+  "parameters": [],
+  "links": [],
+  "hidden": false,
+  "retry": false,
+  "extra": {
+    "severity": "normal",
+    "retries": [],
+    "categories": [],
+    "history": {
+      "statistic": {
+        "failed": 0,
+        "broken": 0,
+        "skipped": 2,
+        "passed": 0,
+        "unknown": 0,
+        "total": 2
+      },
+      "items": [
+        {
+          "uid": "86fdf0e6d062ea98",
+          "reportUrl": "../../20/allure-report//#testresult/86fdf0e6d062ea98",
+          "status": "skipped",
+          "statusDetails": "Test requires backend version: with_validation_fix, current version: with_database_with_fix",
+          "time": {
+            "start": 1797326565635,
+            "stop": 1797326565635,
+            "duration": 0
+          }
+        }
+      ]
+    },
+    "tags": []
+  },
+  "source": "e1f5ded465344044.json",
+  "parameterValues": []
+}

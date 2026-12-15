@@ -1,0 +1,145 @@
+{
+  "uid": "487c46a8d5e1810",
+  "name": "adminCanGenerateAuthTokenTest()",
+  "fullName": "api.Iteration1.LoginUserTest.adminCanGenerateAuthTokenTest",
+  "historyId": "524095300a981b7bae0b36fda0f68126",
+  "time": {
+    "start": 1797326801824,
+    "stop": 1797326802673,
+    "duration": 849
+  },
+  "description": "",
+  "status": "passed",
+  "flaky": false,
+  "newFailed": false,
+  "newBroken": false,
+  "newPassed": false,
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "beforeStages": [],
+  "testStage": {
+    "description": "",
+    "status": "passed",
+    "steps": [
+      {
+        "name": "Отправить запрос POST /api/v1/auth/login",
+        "time": {
+          "start": 1797326801850,
+          "stop": 1797326802661,
+          "duration": 811
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Проверить ответ по спецификации",
+            "time": {
+              "start": 1797326802659,
+              "stop": 1797326802661,
+              "duration": 2
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 1,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      }
+    ],
+    "attachments": [],
+    "parameters": [],
+    "shouldDisplayMessage": false,
+    "stepsCount": 2,
+    "attachmentsCount": 2,
+    "hasContent": true,
+    "attachmentStep": false
+  },
+  "afterStages": [],
+  "labels": [
+    {
+      "name": "junit.platform.uniqueid",
+      "value": "[engine:junit-jupiter]/[class:api.Iteration1.LoginUserTest]/[method:adminCanGenerateAuthTokenTest()]"
+    },
+    {
+      "name": "host",
+      "value": "runnervmdxvd2"
+    },
+    {
+      "name": "thread",
+      "value": "3639@runnervmdxvd2.ForkJoinPool-1-worker-5(27)"
+    },
+    {
+      "name": "framework",
+      "value": "junit-platform"
+    },
+    {
+      "name": "language",
+      "value": "java"
+    },
+    {
+      "name": "package",
+      "value": "api.Iteration1.LoginUserTest"
+    },
+    {
+      "name": "testClass",
+      "value": "api.Iteration1.LoginUserTest"
+    },
+    {
+      "name": "testMethod",
+      "value": "adminCanGenerateAuthTokenTest"
+    },
+    {
+      "name": "suite",
+      "value": "api.Iteration1.LoginUserTest"
+    },
+    {
+      "name": "resultFormat",
+      "value": "allure2"
+    }
+  ],
+  "parameters": [],
+  "links": [],
+  "hidden": false,
+  "retry": false,
+  "extra": {
+    "severity": "normal",
+    "retries": [],
+    "categories": [],
+    "history": {
+      "statistic": {
+        "failed": 0,
+        "broken": 0,
+        "skipped": 0,
+        "passed": 2,
+        "unknown": 0,
+        "total": 2
+      },
+      "items": [
+        {
+          "uid": "9015878eb6566ae",
+          "reportUrl": "../../20/allure-report//#testresult/9015878eb6566ae",
+          "status": "passed",
+          "time": {
+            "start": 1797326544732,
+            "stop": 1797326545564,
+            "duration": 832
+          }
+        }
+      ]
+    },
+    "tags": []
+  },
+  "source": "487c46a8d5e1810.json",
+  "parameterValues": []
+}
