@@ -1,0 +1,492 @@
+{
+  "uid": "f0147bb9fa40f986",
+  "name": "Пользователь видит пополнение в истории операций своего счёта",
+  "fullName": "api.iteration2.GetAccountTransactionsTest.userCanGetAccountTransactions",
+  "historyId": "af49e09aa581944f4a8f508aac338b7a",
+  "time": {
+    "start": 1797326552390,
+    "stop": 1797326555657,
+    "duration": 3267
+  },
+  "description": "",
+  "status": "passed",
+  "flaky": false,
+  "newFailed": false,
+  "newBroken": false,
+  "newPassed": false,
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "beforeStages": [],
+  "testStage": {
+    "description": "",
+    "status": "passed",
+    "steps": [
+      {
+        "name": "Создать пользователя Qz8if9",
+        "time": {
+          "start": 1797326552392,
+          "stop": 1797326552976,
+          "duration": 584
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Отправить запрос POST /api/v1/admin/users",
+            "time": {
+              "start": 1797326552396,
+              "stop": 1797326552970,
+              "duration": 574
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Проверить ответ по спецификации",
+                "time": {
+                  "start": 1797326552967,
+                  "stop": 1797326552970,
+                  "duration": 3
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 1,
+            "attachmentsCount": 2,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Отправить запрос POST /api/v1/auth/login",
+        "time": {
+          "start": 1797326552982,
+          "stop": 1797326553394,
+          "duration": 412
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Проверить ответ по спецификации",
+            "time": {
+              "start": 1797326553394,
+              "stop": 1797326553394,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 1,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Открыть счёт",
+        "time": {
+          "start": 1797326553394,
+          "stop": 1797326553838,
+          "duration": 444
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Отправить запрос POST /api/v1/accounts",
+            "time": {
+              "start": 1797326553395,
+              "stop": 1797326553835,
+              "duration": 440
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Проверить ответ по спецификации",
+                "time": {
+                  "start": 1797326553830,
+                  "stop": 1797326553835,
+                  "duration": 5
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 1,
+            "attachmentsCount": 2,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Внести 125.5 на счёт 10",
+        "time": {
+          "start": 1797326553841,
+          "stop": 1797326554288,
+          "duration": 447
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Отправить запрос POST /api/v1/accounts/deposit",
+            "time": {
+              "start": 1797326553849,
+              "stop": 1797326554274,
+              "duration": 425
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Проверить ответ по спецификации",
+                "time": {
+                  "start": 1797326554273,
+                  "stop": 1797326554274,
+                  "duration": 1
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 1,
+            "attachmentsCount": 2,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Получить операции по счёту 10 через API",
+        "time": {
+          "start": 1797326554300,
+          "stop": 1797326555105,
+          "duration": 805
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Отправить запрос GET /api/v1/accounts/{accountId}/transactions (accountId=10)",
+            "time": {
+              "start": 1797326554301,
+              "stop": 1797326555097,
+              "duration": 796
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Проверить ответ по спецификации",
+                "time": {
+                  "start": 1797326555094,
+                  "stop": 1797326555097,
+                  "duration": 3
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 1,
+            "attachmentsCount": 2,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Проверить число операций по счёту",
+        "time": {
+          "start": 1797326555105,
+          "stop": 1797326555105,
+          "duration": 0
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Ожидаемое значение: 1",
+            "time": {
+              "start": 1797326555105,
+              "stop": 1797326555105,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          },
+          {
+            "name": "Фактическое значение: 1",
+            "time": {
+              "start": 1797326555105,
+              "stop": 1797326555105,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Проверить операцию пополнения в ответе API",
+        "time": {
+          "start": 1797326555117,
+          "stop": 1797326555121,
+          "duration": 4
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Ожидаемое значение: DEPOSIT, сумма 125.5, связанный счёт 10",
+            "time": {
+              "start": 1797326555119,
+              "stop": 1797326555119,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          },
+          {
+            "name": "Фактическое значение: [DEPOSIT, сумма 125.5, связанный счёт 10]",
+            "time": {
+              "start": 1797326555119,
+              "stop": 1797326555119,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Удалить тестового пользователя с ID 26",
+        "time": {
+          "start": 1797326555121,
+          "stop": 1797326555656,
+          "duration": 535
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Отправить запрос DELETE /api/v1/admin/users/{id} (id=26)",
+            "time": {
+              "start": 1797326555128,
+              "stop": 1797326555656,
+              "duration": 528
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Проверить ответ по спецификации",
+                "time": {
+                  "start": 1797326555656,
+                  "stop": 1797326555656,
+                  "duration": 0
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 1,
+            "attachmentsCount": 2,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      }
+    ],
+    "attachments": [],
+    "parameters": [],
+    "shouldDisplayMessage": false,
+    "stepsCount": 23,
+    "attachmentsCount": 12,
+    "hasContent": true,
+    "attachmentStep": false
+  },
+  "afterStages": [],
+  "labels": [
+    {
+      "name": "junit.platform.uniqueid",
+      "value": "[engine:junit-jupiter]/[class:api.iteration2.GetAccountTransactionsTest]/[method:userCanGetAccountTransactions()]"
+    },
+    {
+      "name": "host",
+      "value": "runnervmdxvd2"
+    },
+    {
+      "name": "thread",
+      "value": "3649@runnervmdxvd2.ForkJoinPool-1-worker-2(24)"
+    },
+    {
+      "name": "framework",
+      "value": "junit-platform"
+    },
+    {
+      "name": "language",
+      "value": "java"
+    },
+    {
+      "name": "package",
+      "value": "api.iteration2.GetAccountTransactionsTest"
+    },
+    {
+      "name": "testClass",
+      "value": "api.iteration2.GetAccountTransactionsTest"
+    },
+    {
+      "name": "testMethod",
+      "value": "userCanGetAccountTransactions"
+    },
+    {
+      "name": "suite",
+      "value": "api.iteration2.GetAccountTransactionsTest"
+    },
+    {
+      "name": "resultFormat",
+      "value": "allure2"
+    }
+  ],
+  "parameters": [],
+  "links": [],
+  "hidden": false,
+  "retry": false,
+  "extra": {
+    "severity": "normal",
+    "retries": [],
+    "categories": [],
+    "tags": []
+  },
+  "source": "f0147bb9fa40f986.json",
+  "parameterValues": []
+}

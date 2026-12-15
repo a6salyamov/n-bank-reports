@@ -1,0 +1,382 @@
+{
+  "uid": "caf022f7e0637fcd",
+  "name": "userCannotCreateDepositToNonexistentAccount()",
+  "fullName": "api.iteration2.CreateDepositTest.userCannotCreateDepositToNonexistentAccount",
+  "historyId": "c8ec643bddfb30c1dfc1fb9fcf81bf09",
+  "time": {
+    "start": 1797326565643,
+    "stop": 1797326568848,
+    "duration": 3205
+  },
+  "description": "",
+  "status": "passed",
+  "flaky": false,
+  "newFailed": false,
+  "newBroken": false,
+  "newPassed": false,
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "beforeStages": [],
+  "testStage": {
+    "description": "",
+    "status": "passed",
+    "steps": [
+      {
+        "name": "Создать пользователя D5k",
+        "time": {
+          "start": 1797326565648,
+          "stop": 1797326566524,
+          "duration": 876
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Отправить запрос POST /api/v1/admin/users",
+            "time": {
+              "start": 1797326565656,
+              "stop": 1797326566515,
+              "duration": 859
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Проверить ответ по спецификации",
+                "time": {
+                  "start": 1797326566515,
+                  "stop": 1797326566515,
+                  "duration": 0
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 1,
+            "attachmentsCount": 2,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Отправить запрос POST /api/v1/auth/login",
+        "time": {
+          "start": 1797326566528,
+          "stop": 1797326567161,
+          "duration": 633
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Проверить ответ по спецификации",
+            "time": {
+              "start": 1797326567161,
+              "stop": 1797326567161,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 1,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Найти пользователя D5k в БД",
+        "time": {
+          "start": 1797326567161,
+          "stop": 1797326567187,
+          "duration": 26
+        },
+        "status": "passed",
+        "steps": [],
+        "attachments": [],
+        "parameters": [
+          {
+            "name": "username",
+            "value": "D5k"
+          }
+        ],
+        "shouldDisplayMessage": false,
+        "stepsCount": 0,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Получить из БД счета клиента 41",
+        "time": {
+          "start": 1797326567188,
+          "stop": 1797326567222,
+          "duration": 34
+        },
+        "status": "passed",
+        "steps": [],
+        "attachments": [],
+        "parameters": [
+          {
+            "name": "customerId",
+            "value": "41"
+          }
+        ],
+        "shouldDisplayMessage": false,
+        "stepsCount": 0,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Отправить запрос POST /api/v1/accounts/deposit",
+        "time": {
+          "start": 1797326567222,
+          "stop": 1797326567769,
+          "duration": 547
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Проверить ответ по спецификации",
+            "time": {
+              "start": 1797326567769,
+              "stop": 1797326567769,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 1,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Получить из БД счета клиента 41",
+        "time": {
+          "start": 1797326567779,
+          "stop": 1797326567837,
+          "duration": 58
+        },
+        "status": "passed",
+        "steps": [],
+        "attachments": [],
+        "parameters": [
+          {
+            "name": "customerId",
+            "value": "41"
+          }
+        ],
+        "shouldDisplayMessage": false,
+        "stepsCount": 0,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Проверить, что счета пользователя не изменились",
+        "time": {
+          "start": 1797326567837,
+          "stop": 1797326568145,
+          "duration": 308
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Ожидаемое значение: []",
+            "time": {
+              "start": 1797326567837,
+              "stop": 1797326567837,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          },
+          {
+            "name": "Фактическое значение: []",
+            "time": {
+              "start": 1797326567837,
+              "stop": 1797326567837,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Удалить тестового пользователя с ID 41",
+        "time": {
+          "start": 1797326568145,
+          "stop": 1797326568839,
+          "duration": 694
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Отправить запрос DELETE /api/v1/admin/users/{id} (id=41)",
+            "time": {
+              "start": 1797326568168,
+              "stop": 1797326568839,
+              "duration": 671
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Проверить ответ по спецификации",
+                "time": {
+                  "start": 1797326568839,
+                  "stop": 1797326568839,
+                  "duration": 0
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 1,
+            "attachmentsCount": 2,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      }
+    ],
+    "attachments": [],
+    "parameters": [],
+    "shouldDisplayMessage": false,
+    "stepsCount": 16,
+    "attachmentsCount": 8,
+    "hasContent": true,
+    "attachmentStep": false
+  },
+  "afterStages": [],
+  "labels": [
+    {
+      "name": "junit.platform.uniqueid",
+      "value": "[engine:junit-jupiter]/[class:api.iteration2.CreateDepositTest]/[method:userCannotCreateDepositToNonexistentAccount()]"
+    },
+    {
+      "name": "host",
+      "value": "runnervmdxvd2"
+    },
+    {
+      "name": "thread",
+      "value": "3649@runnervmdxvd2.ForkJoinPool-1-worker-5(27)"
+    },
+    {
+      "name": "framework",
+      "value": "junit-platform"
+    },
+    {
+      "name": "language",
+      "value": "java"
+    },
+    {
+      "name": "package",
+      "value": "api.iteration2.CreateDepositTest"
+    },
+    {
+      "name": "testClass",
+      "value": "api.iteration2.CreateDepositTest"
+    },
+    {
+      "name": "testMethod",
+      "value": "userCannotCreateDepositToNonexistentAccount"
+    },
+    {
+      "name": "suite",
+      "value": "api.iteration2.CreateDepositTest"
+    },
+    {
+      "name": "resultFormat",
+      "value": "allure2"
+    }
+  ],
+  "parameters": [],
+  "links": [],
+  "hidden": false,
+  "retry": false,
+  "extra": {
+    "severity": "normal",
+    "retries": [],
+    "categories": [],
+    "tags": []
+  },
+  "source": "caf022f7e0637fcd.json",
+  "parameterValues": []
+}

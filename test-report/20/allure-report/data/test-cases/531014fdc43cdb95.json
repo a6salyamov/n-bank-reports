@@ -1,0 +1,356 @@
+{
+  "uid": "531014fdc43cdb95",
+  "name": "userCannotChangeNameToInvalidValue(String) [3] invalidName=John Michael Smith",
+  "fullName": "api.iteration2.UpdateProfileNameTest.userCannotChangeNameToInvalidValue",
+  "historyId": "196c54f25cfc0f64c2af0b27b7d447c2",
+  "time": {
+    "start": 1797326535853,
+    "stop": 1797326539670,
+    "duration": 3817
+  },
+  "description": "",
+  "status": "passed",
+  "flaky": false,
+  "newFailed": false,
+  "newBroken": false,
+  "newPassed": false,
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "beforeStages": [],
+  "testStage": {
+    "description": "",
+    "status": "passed",
+    "steps": [
+      {
+        "name": "Создать пользователя TBt2Rsrp",
+        "time": {
+          "start": 1797326535872,
+          "stop": 1797326537051,
+          "duration": 1179
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Отправить запрос POST /api/v1/admin/users",
+            "time": {
+              "start": 1797326535919,
+              "stop": 1797326537021,
+              "duration": 1102
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Проверить ответ по спецификации",
+                "time": {
+                  "start": 1797326537006,
+                  "stop": 1797326537021,
+                  "duration": 15
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 1,
+            "attachmentsCount": 2,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Отправить запрос POST /api/v1/auth/login",
+        "time": {
+          "start": 1797326537087,
+          "stop": 1797326538000,
+          "duration": 913
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Проверить ответ по спецификации",
+            "time": {
+              "start": 1797326538000,
+              "stop": 1797326538000,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 1,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Обновить профиль клиента",
+        "time": {
+          "start": 1797326538026,
+          "stop": 1797326538594,
+          "duration": 568
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Отправить запрос PUT /api/v1/customer/profile",
+            "time": {
+              "start": 1797326538026,
+              "stop": 1797326538594,
+              "duration": 568
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Проверить ответ по спецификации",
+                "time": {
+                  "start": 1797326538590,
+                  "stop": 1797326538594,
+                  "duration": 4
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 1,
+            "attachmentsCount": 2,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Найти пользователя TBt2Rsrp в БД",
+        "time": {
+          "start": 1797326538594,
+          "stop": 1797326538804,
+          "duration": 210
+        },
+        "status": "passed",
+        "steps": [],
+        "attachments": [],
+        "parameters": [
+          {
+            "name": "username",
+            "value": "TBt2Rsrp"
+          }
+        ],
+        "shouldDisplayMessage": false,
+        "stepsCount": 0,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Проверить, что некорректное имя не записано в БД",
+        "time": {
+          "start": 1797326538808,
+          "stop": 1797326538808,
+          "duration": 0
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Ожидаемое значение: null",
+            "time": {
+              "start": 1797326538808,
+              "stop": 1797326538808,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          },
+          {
+            "name": "Фактическое значение: null",
+            "time": {
+              "start": 1797326538808,
+              "stop": 1797326538808,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Удалить тестового пользователя с ID 16",
+        "time": {
+          "start": 1797326538809,
+          "stop": 1797326539657,
+          "duration": 848
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Отправить запрос DELETE /api/v1/admin/users/{id} (id=16)",
+            "time": {
+              "start": 1797326538838,
+              "stop": 1797326539657,
+              "duration": 819
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Проверить ответ по спецификации",
+                "time": {
+                  "start": 1797326539655,
+                  "stop": 1797326539657,
+                  "duration": 2
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 1,
+            "attachmentsCount": 2,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      }
+    ],
+    "attachments": [],
+    "parameters": [],
+    "shouldDisplayMessage": false,
+    "stepsCount": 15,
+    "attachmentsCount": 8,
+    "hasContent": true,
+    "attachmentStep": false
+  },
+  "afterStages": [],
+  "labels": [
+    {
+      "name": "junit.platform.uniqueid",
+      "value": "[engine:junit-jupiter]/[class:api.iteration2.UpdateProfileNameTest]/[test-template:userCannotChangeNameToInvalidValue(java.lang.String)]/[test-template-invocation:#3]"
+    },
+    {
+      "name": "host",
+      "value": "runnervmdxvd2"
+    },
+    {
+      "name": "thread",
+      "value": "3649@runnervmdxvd2.ForkJoinPool-1-worker-1(23)"
+    },
+    {
+      "name": "framework",
+      "value": "junit-platform"
+    },
+    {
+      "name": "language",
+      "value": "java"
+    },
+    {
+      "name": "package",
+      "value": "api.iteration2.UpdateProfileNameTest"
+    },
+    {
+      "name": "testClass",
+      "value": "api.iteration2.UpdateProfileNameTest"
+    },
+    {
+      "name": "testMethod",
+      "value": "userCannotChangeNameToInvalidValue"
+    },
+    {
+      "name": "suite",
+      "value": "api.iteration2.UpdateProfileNameTest"
+    },
+    {
+      "name": "resultFormat",
+      "value": "allure2"
+    }
+  ],
+  "parameters": [],
+  "links": [],
+  "hidden": false,
+  "retry": false,
+  "extra": {
+    "severity": "normal",
+    "retries": [],
+    "categories": [],
+    "tags": []
+  },
+  "source": "531014fdc43cdb95.json",
+  "parameterValues": []
+}

@@ -1,0 +1,76 @@
+{
+  "uid": "977d159aa674f485",
+  "name": "userCannotTransferMoreThanAccountBalanceBeforeFraudCheck(FraudCheckStub)",
+  "fullName": "api.iteration2.TransferWithFraudCheckTest.userCannotTransferMoreThanAccountBalanceBeforeFraudCheck",
+  "historyId": "de542cdd56f95b4d14b0642a5a43fbe9",
+  "time": {
+    "start": 1797326552161,
+    "stop": 1797326552161,
+    "duration": 0
+  },
+  "description": "",
+  "status": "skipped",
+  "statusMessage": "Test requires backend version: with_fraud_check_with_transfer_fix, current version: with_database_with_fix",
+  "flaky": false,
+  "newFailed": false,
+  "newBroken": false,
+  "newPassed": false,
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "beforeStages": [],
+  "afterStages": [],
+  "labels": [
+    {
+      "name": "junit.platform.uniqueid",
+      "value": "[engine:junit-jupiter]/[class:api.iteration2.TransferWithFraudCheckTest]/[method:userCannotTransferMoreThanAccountBalanceBeforeFraudCheck(common.wiremock.FraudCheckStub)]"
+    },
+    {
+      "name": "host",
+      "value": "runnervmdxvd2"
+    },
+    {
+      "name": "thread",
+      "value": "3649@runnervmdxvd2.ForkJoinPool-1-worker-5(27)"
+    },
+    {
+      "name": "framework",
+      "value": "junit-platform"
+    },
+    {
+      "name": "language",
+      "value": "java"
+    },
+    {
+      "name": "package",
+      "value": "api.iteration2.TransferWithFraudCheckTest"
+    },
+    {
+      "name": "testClass",
+      "value": "api.iteration2.TransferWithFraudCheckTest"
+    },
+    {
+      "name": "testMethod",
+      "value": "userCannotTransferMoreThanAccountBalanceBeforeFraudCheck"
+    },
+    {
+      "name": "suite",
+      "value": "api.iteration2.TransferWithFraudCheckTest"
+    },
+    {
+      "name": "resultFormat",
+      "value": "allure2"
+    }
+  ],
+  "parameters": [],
+  "links": [],
+  "hidden": false,
+  "retry": false,
+  "extra": {
+    "severity": "normal",
+    "retries": [],
+    "categories": [],
+    "tags": []
+  },
+  "source": "977d159aa674f485.json",
+  "parameterValues": []
+}
