@@ -1,0 +1,839 @@
+{
+  "uid": "257a7942dc577d41",
+  "name": "adminCanCreateUserTest()",
+  "fullName": "ui.iteration1.CreateUserTest.adminCanCreateUserTest",
+  "historyId": "38915b4edd18bec584bf2e804f181969",
+  "time": {
+    "start": 1797327415767,
+    "stop": 1797327430234,
+    "duration": 14467
+  },
+  "description": "",
+  "status": "passed",
+  "flaky": false,
+  "newFailed": false,
+  "newBroken": false,
+  "newPassed": false,
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "beforeStages": [],
+  "testStage": {
+    "description": "",
+    "status": "passed",
+    "steps": [
+      {
+        "name": "Авторизовать в браузере пользователя admin",
+        "time": {
+          "start": 1797327415820,
+          "stop": 1797327421319,
+          "duration": 5499
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "$(\"open\") http://nginx/",
+            "time": {
+              "start": 1797327416337,
+              "stop": 1797327421172,
+              "duration": 4835
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "$(\"webdriver\") create()",
+                "time": {
+                  "start": 1797327416354,
+                  "stop": 1797327420621,
+                  "duration": 4267
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 1,
+            "attachmentsCount": 0,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Открыть страницу /admin",
+        "time": {
+          "start": 1797327421393,
+          "stop": 1797327421804,
+          "duration": 411
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "$(\"open\") http://nginx/admin",
+            "time": {
+              "start": 1797327421393,
+              "stop": 1797327421603,
+              "duration": 210
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 1,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Создать пользователя w92FXvhLVq",
+        "time": {
+          "start": 1797327421808,
+          "stop": 1797327422919,
+          "duration": 1111
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "$(\"[placeholder=\"Username\"]\") send keys(w92FXvhLVq)",
+            "time": {
+              "start": 1797327421808,
+              "stop": 1797327422120,
+              "duration": 312
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          },
+          {
+            "name": "$(\"[placeholder=\"Password\"]\") set value(************)",
+            "time": {
+              "start": 1797327422121,
+              "stop": 1797327422638,
+              "duration": 517
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          },
+          {
+            "name": "$(\"by text: Add User\") click()",
+            "time": {
+              "start": 1797327422638,
+              "stop": 1797327422919,
+              "duration": 281
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 3,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Проверить и закрыть уведомление",
+        "time": {
+          "start": 1797327424898,
+          "stop": 1797327425644,
+          "duration": 746
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Ожидаемое значение: ✅ User created successfully!",
+            "time": {
+              "start": 1797327424899,
+              "stop": 1797327424899,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          },
+          {
+            "name": "Фактическое значение: ✅ User created successfully!",
+            "time": {
+              "start": 1797327424899,
+              "stop": 1797327424899,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Дождаться появления пользователя в API по логину w92FXvhLVq",
+        "time": {
+          "start": 1797327425692,
+          "stop": 1797327428390,
+          "duration": 2698
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Попытка 1 из 5",
+            "time": {
+              "start": 1797327425703,
+              "stop": 1797327428390,
+              "duration": 2687
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Получить список пользователей",
+                "time": {
+                  "start": 1797327425703,
+                  "stop": 1797327428381,
+                  "duration": 2678
+                },
+                "status": "passed",
+                "steps": [
+                  {
+                    "name": "Отправить запрос GET /api/v1/admin/users",
+                    "time": {
+                      "start": 1797327425830,
+                      "stop": 1797327428034,
+                      "duration": 2204
+                    },
+                    "status": "passed",
+                    "steps": [
+                      {
+                        "name": "Проверить ответ по спецификации",
+                        "time": {
+                          "start": 1797327428033,
+                          "stop": 1797327428034,
+                          "duration": 1
+                        },
+                        "status": "passed",
+                        "steps": [],
+                        "attachments": [],
+                        "parameters": [],
+                        "shouldDisplayMessage": false,
+                        "stepsCount": 0,
+                        "attachmentsCount": 0,
+                        "hasContent": false,
+                        "attachmentStep": false
+                      }
+                    ],
+                    "attachments": [],
+                    "parameters": [],
+                    "shouldDisplayMessage": false,
+                    "stepsCount": 1,
+                    "attachmentsCount": 2,
+                    "hasContent": true,
+                    "attachmentStep": false
+                  }
+                ],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 2,
+                "attachmentsCount": 2,
+                "hasContent": true,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 3,
+            "attachmentsCount": 2,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 4,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Найти в панели администратора пользователя w92FXvhLVq",
+        "time": {
+          "start": 1797327428391,
+          "stop": 1797327429070,
+          "duration": 679
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Попытка 1 из 3",
+            "time": {
+              "start": 1797327428391,
+              "stop": 1797327429070,
+              "duration": 679
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Получить список пользователей в панели администратора",
+                "time": {
+                  "start": 1797327428391,
+                  "stop": 1797327429070,
+                  "duration": 679
+                },
+                "status": "passed",
+                "steps": [
+                  {
+                    "name": "$(\"by text: All Users/By.xpath: ../li.snapshot(5 elements)[0]\") get text()",
+                    "time": {
+                      "start": 1797327428552,
+                      "stop": 1797327428625,
+                      "duration": 73
+                    },
+                    "status": "passed",
+                    "steps": [],
+                    "attachments": [],
+                    "parameters": [],
+                    "shouldDisplayMessage": false,
+                    "stepsCount": 0,
+                    "attachmentsCount": 0,
+                    "hasContent": false,
+                    "attachmentStep": false
+                  },
+                  {
+                    "name": "$(\"by text: All Users/By.xpath: ../li.snapshot(5 elements)[1]\") get text()",
+                    "time": {
+                      "start": 1797327428626,
+                      "stop": 1797327428766,
+                      "duration": 140
+                    },
+                    "status": "passed",
+                    "steps": [],
+                    "attachments": [],
+                    "parameters": [],
+                    "shouldDisplayMessage": false,
+                    "stepsCount": 0,
+                    "attachmentsCount": 0,
+                    "hasContent": false,
+                    "attachmentStep": false
+                  },
+                  {
+                    "name": "$(\"by text: All Users/By.xpath: ../li.snapshot(5 elements)[2]\") get text()",
+                    "time": {
+                      "start": 1797327428766,
+                      "stop": 1797327428862,
+                      "duration": 96
+                    },
+                    "status": "passed",
+                    "steps": [],
+                    "attachments": [],
+                    "parameters": [],
+                    "shouldDisplayMessage": false,
+                    "stepsCount": 0,
+                    "attachmentsCount": 0,
+                    "hasContent": false,
+                    "attachmentStep": false
+                  },
+                  {
+                    "name": "$(\"by text: All Users/By.xpath: ../li.snapshot(5 elements)[3]\") get text()",
+                    "time": {
+                      "start": 1797327428867,
+                      "stop": 1797327428960,
+                      "duration": 93
+                    },
+                    "status": "passed",
+                    "steps": [],
+                    "attachments": [],
+                    "parameters": [],
+                    "shouldDisplayMessage": false,
+                    "stepsCount": 0,
+                    "attachmentsCount": 0,
+                    "hasContent": false,
+                    "attachmentStep": false
+                  },
+                  {
+                    "name": "$(\"by text: All Users/By.xpath: ../li.snapshot(5 elements)[4]\") get text()",
+                    "time": {
+                      "start": 1797327428967,
+                      "stop": 1797327429070,
+                      "duration": 103
+                    },
+                    "status": "passed",
+                    "steps": [],
+                    "attachments": [],
+                    "parameters": [],
+                    "shouldDisplayMessage": false,
+                    "stepsCount": 0,
+                    "attachmentsCount": 0,
+                    "hasContent": false,
+                    "attachmentStep": false
+                  }
+                ],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 5,
+                "attachmentsCount": 0,
+                "hasContent": true,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 6,
+            "attachmentsCount": 0,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 7,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Проверить наличие карточки нового пользователя",
+        "time": {
+          "start": 1797327429093,
+          "stop": 1797327429116,
+          "duration": 23
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Ожидаемое значение: true",
+            "time": {
+              "start": 1797327429093,
+              "stop": 1797327429093,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          },
+          {
+            "name": "Фактическое значение: true",
+            "time": {
+              "start": 1797327429093,
+              "stop": 1797327429093,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Сверить данные пользователя в API с введёнными данными",
+        "time": {
+          "start": 1797327429117,
+          "stop": 1797327429192,
+          "duration": 75
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Проверить поле username",
+            "time": {
+              "start": 1797327429175,
+              "stop": 1797327429175,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Ожидаемое значение: w92FXvhLVq",
+                "time": {
+                  "start": 1797327429175,
+                  "stop": 1797327429175,
+                  "duration": 0
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              },
+              {
+                "name": "Фактическое значение: w92FXvhLVq",
+                "time": {
+                  "start": 1797327429175,
+                  "stop": 1797327429175,
+                  "duration": 0
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 2,
+            "attachmentsCount": 0,
+            "hasContent": true,
+            "attachmentStep": false
+          },
+          {
+            "name": "Проверить поле role",
+            "time": {
+              "start": 1797327429175,
+              "stop": 1797327429176,
+              "duration": 1
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Ожидаемое значение: USER",
+                "time": {
+                  "start": 1797327429176,
+                  "stop": 1797327429176,
+                  "duration": 0
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              },
+              {
+                "name": "Фактическое значение: USER",
+                "time": {
+                  "start": 1797327429176,
+                  "stop": 1797327429176,
+                  "duration": 0
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 2,
+            "attachmentsCount": 0,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 6,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Закрыть браузер",
+        "time": {
+          "start": 1797327429192,
+          "stop": 1797327429283,
+          "duration": 91
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "$(\"webdriver\") close()",
+            "time": {
+              "start": 1797327429192,
+              "stop": 1797327429283,
+              "duration": 91
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 1,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Удалить тестового пользователя с ID 5",
+        "time": {
+          "start": 1797327429306,
+          "stop": 1797327430234,
+          "duration": 928
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Отправить запрос DELETE /api/v1/admin/users/{id} (id=5)",
+            "time": {
+              "start": 1797327429596,
+              "stop": 1797327430234,
+              "duration": 638
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Проверить ответ по спецификации",
+                "time": {
+                  "start": 1797327430233,
+                  "stop": 1797327430234,
+                  "duration": 1
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 1,
+            "attachmentsCount": 2,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      }
+    ],
+    "attachments": [],
+    "parameters": [],
+    "shouldDisplayMessage": false,
+    "stepsCount": 40,
+    "attachmentsCount": 4,
+    "hasContent": true,
+    "attachmentStep": false
+  },
+  "afterStages": [],
+  "labels": [
+    {
+      "name": "junit.platform.uniqueid",
+      "value": "[engine:junit-jupiter]/[class:ui.iteration1.CreateUserTest]/[method:adminCanCreateUserTest()]"
+    },
+    {
+      "name": "host",
+      "value": "runnervmdxvd2"
+    },
+    {
+      "name": "thread",
+      "value": "3770@runnervmdxvd2.ForkJoinPool-1-worker-3(25)"
+    },
+    {
+      "name": "framework",
+      "value": "junit-platform"
+    },
+    {
+      "name": "language",
+      "value": "java"
+    },
+    {
+      "name": "package",
+      "value": "ui.iteration1.CreateUserTest"
+    },
+    {
+      "name": "testClass",
+      "value": "ui.iteration1.CreateUserTest"
+    },
+    {
+      "name": "testMethod",
+      "value": "adminCanCreateUserTest"
+    },
+    {
+      "name": "suite",
+      "value": "ui.iteration1.CreateUserTest"
+    },
+    {
+      "name": "resultFormat",
+      "value": "allure2"
+    }
+  ],
+  "parameters": [],
+  "links": [],
+  "hidden": false,
+  "retry": false,
+  "extra": {
+    "severity": "normal",
+    "retries": [],
+    "categories": [],
+    "history": {
+      "statistic": {
+        "failed": 0,
+        "broken": 0,
+        "skipped": 0,
+        "passed": 5,
+        "unknown": 0,
+        "total": 5
+      },
+      "items": [
+        {
+          "uid": "3c7e0581e58567f0",
+          "reportUrl": "../../24/allure-report//#testresult/3c7e0581e58567f0",
+          "status": "passed",
+          "time": {
+            "start": 1797327219895,
+            "stop": 1797327229676,
+            "duration": 9781
+          }
+        },
+        {
+          "uid": "aba472e47129bfbf",
+          "reportUrl": "../../23/allure-report//#testresult/aba472e47129bfbf",
+          "status": "passed",
+          "time": {
+            "start": 1797326983009,
+            "stop": 1797326998236,
+            "duration": 15227
+          }
+        },
+        {
+          "uid": "c04bf18bab1ec80",
+          "reportUrl": "../../22/allure-report//#testresult/c04bf18bab1ec80",
+          "status": "passed",
+          "time": {
+            "start": 1797326769789,
+            "stop": 1797326781140,
+            "duration": 11351
+          }
+        },
+        {
+          "uid": "298b95227ef63f97",
+          "reportUrl": "../../20/allure-report//#testresult/298b95227ef63f97",
+          "status": "passed",
+          "time": {
+            "start": 1797326511525,
+            "stop": 1797326523926,
+            "duration": 12401
+          }
+        }
+      ]
+    },
+    "tags": []
+  },
+  "source": "257a7942dc577d41.json",
+  "parameterValues": []
+}

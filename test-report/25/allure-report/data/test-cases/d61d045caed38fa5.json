@@ -1,0 +1,336 @@
+{
+  "uid": "d61d045caed38fa5",
+  "name": "adminCanNotCreateUserWithInvalidData(String, String, String, String, List) [3] Некорректное поле username",
+  "fullName": "api.Iteration1.CreateUserTest.adminCanNotCreateUserWithInvalidData",
+  "historyId": "efb0f810223a615d90f7c29447bf98d",
+  "time": {
+    "start": 1797327457603,
+    "stop": 1797327459454,
+    "duration": 1851
+  },
+  "description": "",
+  "status": "passed",
+  "flaky": false,
+  "newFailed": false,
+  "newBroken": false,
+  "newPassed": false,
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "beforeStages": [],
+  "testStage": {
+    "description": "",
+    "status": "passed",
+    "steps": [
+      {
+        "name": "Отправить запрос POST /api/v1/admin/users",
+        "time": {
+          "start": 1797327457623,
+          "stop": 1797327458432,
+          "duration": 809
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Проверить ответ по спецификации",
+            "time": {
+              "start": 1797327458330,
+              "stop": 1797327458432,
+              "duration": 102
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 1,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Отправить запрос GET /api/v1/admin/users",
+        "time": {
+          "start": 1797327458442,
+          "stop": 1797327459185,
+          "duration": 743
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Проверить ответ по спецификации",
+            "time": {
+              "start": 1797327459185,
+              "stop": 1797327459185,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 1,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Проверить наличие пользователя с некорректными данными в API",
+        "time": {
+          "start": 1797327459348,
+          "stop": 1797327459348,
+          "duration": 0
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Ожидаемое значение: false",
+            "time": {
+              "start": 1797327459348,
+              "stop": 1797327459348,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          },
+          {
+            "name": "Фактическое значение: false",
+            "time": {
+              "start": 1797327459348,
+              "stop": 1797327459348,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Найти пользователя abc$ в БД",
+        "time": {
+          "start": 1797327459358,
+          "stop": 1797327459428,
+          "duration": 70
+        },
+        "status": "passed",
+        "steps": [],
+        "attachments": [],
+        "parameters": [
+          {
+            "name": "username",
+            "value": "abc$"
+          }
+        ],
+        "shouldDisplayMessage": false,
+        "stepsCount": 0,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Проверить, что пользователя нет в БД",
+        "time": {
+          "start": 1797327459428,
+          "stop": 1797327459436,
+          "duration": 8
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Ожидаемое значение: false",
+            "time": {
+              "start": 1797327459436,
+              "stop": 1797327459436,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          },
+          {
+            "name": "Фактическое значение: false",
+            "time": {
+              "start": 1797327459436,
+              "stop": 1797327459436,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      }
+    ],
+    "attachments": [],
+    "parameters": [],
+    "shouldDisplayMessage": false,
+    "stepsCount": 11,
+    "attachmentsCount": 4,
+    "hasContent": true,
+    "attachmentStep": false
+  },
+  "afterStages": [],
+  "labels": [
+    {
+      "name": "junit.platform.uniqueid",
+      "value": "[engine:junit-jupiter]/[class:api.Iteration1.CreateUserTest]/[test-template:adminCanNotCreateUserWithInvalidData(java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.util.List)]/[test-template-invocation:#3]"
+    },
+    {
+      "name": "host",
+      "value": "runnervmdxvd2"
+    },
+    {
+      "name": "thread",
+      "value": "3770@runnervmdxvd2.ForkJoinPool-1-worker-2(24)"
+    },
+    {
+      "name": "framework",
+      "value": "junit-platform"
+    },
+    {
+      "name": "language",
+      "value": "java"
+    },
+    {
+      "name": "package",
+      "value": "api.Iteration1.CreateUserTest"
+    },
+    {
+      "name": "testClass",
+      "value": "api.Iteration1.CreateUserTest"
+    },
+    {
+      "name": "testMethod",
+      "value": "adminCanNotCreateUserWithInvalidData"
+    },
+    {
+      "name": "suite",
+      "value": "api.Iteration1.CreateUserTest"
+    },
+    {
+      "name": "resultFormat",
+      "value": "allure2"
+    }
+  ],
+  "parameters": [],
+  "links": [],
+  "hidden": false,
+  "retry": false,
+  "extra": {
+    "severity": "normal",
+    "retries": [],
+    "categories": [],
+    "history": {
+      "statistic": {
+        "failed": 0,
+        "broken": 0,
+        "skipped": 0,
+        "passed": 5,
+        "unknown": 0,
+        "total": 5
+      },
+      "items": [
+        {
+          "uid": "73057225b73268d4",
+          "reportUrl": "../../24/allure-report//#testresult/73057225b73268d4",
+          "status": "passed",
+          "time": {
+            "start": 1797327248179,
+            "stop": 1797327249296,
+            "duration": 1117
+          }
+        },
+        {
+          "uid": "3c82b2b34e0935b9",
+          "reportUrl": "../../23/allure-report//#testresult/3c82b2b34e0935b9",
+          "status": "passed",
+          "time": {
+            "start": 1797327026339,
+            "stop": 1797327028099,
+            "duration": 1760
+          }
+        },
+        {
+          "uid": "afd781495b18169e",
+          "reportUrl": "../../22/allure-report//#testresult/afd781495b18169e",
+          "status": "passed",
+          "time": {
+            "start": 1797326801403,
+            "stop": 1797326802961,
+            "duration": 1558
+          }
+        },
+        {
+          "uid": "f0ae1ed12d7c4b93",
+          "reportUrl": "../../20/allure-report//#testresult/f0ae1ed12d7c4b93",
+          "status": "passed",
+          "time": {
+            "start": 1797326547145,
+            "stop": 1797326548590,
+            "duration": 1445
+          }
+        }
+      ]
+    },
+    "tags": []
+  },
+  "source": "d61d045caed38fa5.json",
+  "parameterValues": []
+}

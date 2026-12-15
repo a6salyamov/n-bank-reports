@@ -1,0 +1,333 @@
+{
+  "uid": "b282b51a12522222",
+  "name": "userCanGenerateAuthTokenTest()",
+  "fullName": "api.Iteration1.LoginUserTest.userCanGenerateAuthTokenTest",
+  "historyId": "3ea74dea7c9e25f237ae7d73d3f235eb",
+  "time": {
+    "start": 1797327460628,
+    "stop": 1797327462699,
+    "duration": 2071
+  },
+  "description": "",
+  "status": "passed",
+  "flaky": false,
+  "newFailed": false,
+  "newBroken": false,
+  "newPassed": false,
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "beforeStages": [],
+  "testStage": {
+    "description": "",
+    "status": "passed",
+    "steps": [
+      {
+        "name": "Создать пользователя tGkEL0G",
+        "time": {
+          "start": 1797327460662,
+          "stop": 1797327461533,
+          "duration": 871
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Отправить запрос POST /api/v1/admin/users",
+            "time": {
+              "start": 1797327460705,
+              "stop": 1797327461512,
+              "duration": 807
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Проверить ответ по спецификации",
+                "time": {
+                  "start": 1797327461511,
+                  "stop": 1797327461512,
+                  "duration": 1
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 1,
+            "attachmentsCount": 2,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Отправить запрос POST /api/v1/auth/login",
+        "time": {
+          "start": 1797327461562,
+          "stop": 1797327462126,
+          "duration": 564
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Проверить ответ по спецификации",
+            "time": {
+              "start": 1797327462126,
+              "stop": 1797327462126,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 1,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Проверить наличие заголовка Authorization",
+        "time": {
+          "start": 1797327462126,
+          "stop": 1797327462126,
+          "duration": 0
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Ожидаемое значение: true",
+            "time": {
+              "start": 1797327462126,
+              "stop": 1797327462126,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          },
+          {
+            "name": "Фактическое значение: true",
+            "time": {
+              "start": 1797327462126,
+              "stop": 1797327462126,
+              "duration": 0
+            },
+            "status": "passed",
+            "steps": [],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 0,
+            "attachmentsCount": 0,
+            "hasContent": false,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 0,
+        "hasContent": true,
+        "attachmentStep": false
+      },
+      {
+        "name": "Удалить тестового пользователя с ID 23",
+        "time": {
+          "start": 1797327462132,
+          "stop": 1797327462694,
+          "duration": 562
+        },
+        "status": "passed",
+        "steps": [
+          {
+            "name": "Отправить запрос DELETE /api/v1/admin/users/{id} (id=23)",
+            "time": {
+              "start": 1797327462140,
+              "stop": 1797327462694,
+              "duration": 554
+            },
+            "status": "passed",
+            "steps": [
+              {
+                "name": "Проверить ответ по спецификации",
+                "time": {
+                  "start": 1797327462690,
+                  "stop": 1797327462694,
+                  "duration": 4
+                },
+                "status": "passed",
+                "steps": [],
+                "attachments": [],
+                "parameters": [],
+                "shouldDisplayMessage": false,
+                "stepsCount": 0,
+                "attachmentsCount": 0,
+                "hasContent": false,
+                "attachmentStep": false
+              }
+            ],
+            "attachments": [],
+            "parameters": [],
+            "shouldDisplayMessage": false,
+            "stepsCount": 1,
+            "attachmentsCount": 2,
+            "hasContent": true,
+            "attachmentStep": false
+          }
+        ],
+        "attachments": [],
+        "parameters": [],
+        "shouldDisplayMessage": false,
+        "stepsCount": 2,
+        "attachmentsCount": 2,
+        "hasContent": true,
+        "attachmentStep": false
+      }
+    ],
+    "attachments": [],
+    "parameters": [],
+    "shouldDisplayMessage": false,
+    "stepsCount": 11,
+    "attachmentsCount": 6,
+    "hasContent": true,
+    "attachmentStep": false
+  },
+  "afterStages": [],
+  "labels": [
+    {
+      "name": "junit.platform.uniqueid",
+      "value": "[engine:junit-jupiter]/[class:api.Iteration1.LoginUserTest]/[method:userCanGenerateAuthTokenTest()]"
+    },
+    {
+      "name": "host",
+      "value": "runnervmdxvd2"
+    },
+    {
+      "name": "thread",
+      "value": "3770@runnervmdxvd2.ForkJoinPool-1-worker-5(27)"
+    },
+    {
+      "name": "framework",
+      "value": "junit-platform"
+    },
+    {
+      "name": "language",
+      "value": "java"
+    },
+    {
+      "name": "package",
+      "value": "api.Iteration1.LoginUserTest"
+    },
+    {
+      "name": "testClass",
+      "value": "api.Iteration1.LoginUserTest"
+    },
+    {
+      "name": "testMethod",
+      "value": "userCanGenerateAuthTokenTest"
+    },
+    {
+      "name": "suite",
+      "value": "api.Iteration1.LoginUserTest"
+    },
+    {
+      "name": "resultFormat",
+      "value": "allure2"
+    }
+  ],
+  "parameters": [],
+  "links": [],
+  "hidden": false,
+  "retry": false,
+  "extra": {
+    "severity": "normal",
+    "retries": [],
+    "categories": [],
+    "history": {
+      "statistic": {
+        "failed": 0,
+        "broken": 0,
+        "skipped": 0,
+        "passed": 5,
+        "unknown": 0,
+        "total": 5
+      },
+      "items": [
+        {
+          "uid": "77b5a60c2a9f76a1",
+          "reportUrl": "../../24/allure-report//#testresult/77b5a60c2a9f76a1",
+          "status": "passed",
+          "time": {
+            "start": 1797327250567,
+            "stop": 1797327252401,
+            "duration": 1834
+          }
+        },
+        {
+          "uid": "d0c23f62012958e6",
+          "reportUrl": "../../23/allure-report//#testresult/d0c23f62012958e6",
+          "status": "passed",
+          "time": {
+            "start": 1797327029643,
+            "stop": 1797327031813,
+            "duration": 2170
+          }
+        },
+        {
+          "uid": "8b520255a063d032",
+          "reportUrl": "../../22/allure-report//#testresult/8b520255a063d032",
+          "status": "passed",
+          "time": {
+            "start": 1797326807422,
+            "stop": 1797326809111,
+            "duration": 1689
+          }
+        },
+        {
+          "uid": "c8f015f2651adbae",
+          "reportUrl": "../../20/allure-report//#testresult/c8f015f2651adbae",
+          "status": "passed",
+          "time": {
+            "start": 1797326549539,
+            "stop": 1797326552142,
+            "duration": 2603
+          }
+        }
+      ]
+    },
+    "tags": []
+  },
+  "source": "b282b51a12522222.json",
+  "parameterValues": []
+}
