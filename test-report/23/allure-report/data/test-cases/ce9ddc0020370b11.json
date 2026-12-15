@@ -1,0 +1,110 @@
+{
+  "uid": "ce9ddc0020370b11",
+  "name": "userCanTransferWhenFraudCheckApproved(FraudCheckStub)",
+  "fullName": "api.iteration2.TransferWithFraudCheckTest.userCanTransferWhenFraudCheckApproved",
+  "historyId": "ab3010a23a25bbcf5c549c11cd714e60",
+  "time": {
+    "start": 1797327031955,
+    "stop": 1797327031955,
+    "duration": 0
+  },
+  "description": "",
+  "status": "skipped",
+  "statusMessage": "Test requires backend version: with_fraud_check_with_transfer_fix, current version: with_database_with_fix",
+  "flaky": false,
+  "newFailed": false,
+  "newBroken": false,
+  "newPassed": false,
+  "retriesCount": 0,
+  "retriesStatusChange": false,
+  "beforeStages": [],
+  "afterStages": [],
+  "labels": [
+    {
+      "name": "junit.platform.uniqueid",
+      "value": "[engine:junit-jupiter]/[class:api.iteration2.TransferWithFraudCheckTest]/[method:userCanTransferWhenFraudCheckApproved(common.wiremock.FraudCheckStub)]"
+    },
+    {
+      "name": "host",
+      "value": "runnervmdxvd2"
+    },
+    {
+      "name": "thread",
+      "value": "3773@runnervmdxvd2.ForkJoinPool-1-worker-2(24)"
+    },
+    {
+      "name": "framework",
+      "value": "junit-platform"
+    },
+    {
+      "name": "language",
+      "value": "java"
+    },
+    {
+      "name": "package",
+      "value": "api.iteration2.TransferWithFraudCheckTest"
+    },
+    {
+      "name": "testClass",
+      "value": "api.iteration2.TransferWithFraudCheckTest"
+    },
+    {
+      "name": "testMethod",
+      "value": "userCanTransferWhenFraudCheckApproved"
+    },
+    {
+      "name": "suite",
+      "value": "api.iteration2.TransferWithFraudCheckTest"
+    },
+    {
+      "name": "resultFormat",
+      "value": "allure2"
+    }
+  ],
+  "parameters": [],
+  "links": [],
+  "hidden": false,
+  "retry": false,
+  "extra": {
+    "severity": "normal",
+    "retries": [],
+    "categories": [],
+    "history": {
+      "statistic": {
+        "failed": 0,
+        "broken": 0,
+        "skipped": 3,
+        "passed": 0,
+        "unknown": 0,
+        "total": 3
+      },
+      "items": [
+        {
+          "uid": "67f5b062c404228a",
+          "reportUrl": "../../22/allure-report//#testresult/67f5b062c404228a",
+          "status": "skipped",
+          "statusDetails": "Test requires backend version: with_fraud_check_with_transfer_fix, current version: with_database_with_fix",
+          "time": {
+            "start": 1797326805764,
+            "stop": 1797326805764,
+            "duration": 0
+          }
+        },
+        {
+          "uid": "d410db5aa0c9c742",
+          "reportUrl": "../../20/allure-report//#testresult/d410db5aa0c9c742",
+          "status": "skipped",
+          "statusDetails": "Test requires backend version: with_fraud_check_with_transfer_fix, current version: with_database_with_fix",
+          "time": {
+            "start": 1797326552166,
+            "stop": 1797326552166,
+            "duration": 0
+          }
+        }
+      ]
+    },
+    "tags": []
+  },
+  "source": "ce9ddc0020370b11.json",
+  "parameterValues": []
+}
